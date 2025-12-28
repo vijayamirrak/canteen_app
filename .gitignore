@@ -49,7 +49,6 @@ linux/**/build/
 .env
 secrets.json
 
-# Optional: ignore google services files if you don't want them in repo
-# Uncomment to ignore google-service files:
-# android/app/google-services.json
-# ios/Runner/GoogleService-Info.plist
+# Google services files (recommended to ignore if you don't want them in repo)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
